@@ -14,7 +14,7 @@ var Client = new HttpClient(Handler)
 
 var client = new DiscuitClient(Client);
 _ = await client.GetInitial();
-_ = await client.Authenticate(new Credentials("mmstiver", "XfPF*;-^h/OA4wWs"));
+_ = await client.Authenticate(new Credentials("mmstiver", **password**));
 
 var devCommunity = (await client.GetCommunities(searchQuery: "programming"))
     ?.SingleOrDefault();
