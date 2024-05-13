@@ -1,4 +1,4 @@
-using DiscuitSharp.Core;
+```using DiscuitSharp.Core;
 using DiscuitSharp.Core.Auth;
 using DiscuitSharp.Core.Content;
 using System.Net;
@@ -34,3 +34,4 @@ if (devCommunity is not null && !String.IsNullOrEmpty(devCommunity.Name)) {
 
     }
 }
+```
